@@ -1,6 +1,6 @@
 # DCS: Document Context Search
 
-*State: released as a Windows installer at version 1.3, and used by people other than me.*
+*State: released as a Windows MSI installer at version 1.3, and used by people other than me.*
 
 ## The problem
 
@@ -10,11 +10,11 @@ File search tells you which file contains a word. It does not tell you why that 
 
 DCS searches inside PDF, Word, OpenDocument, text and Markdown files on a Windows PC. It returns passages, not just file names.
 
-- **Passages in context,** with the amount of surrounding text adjustable. A double-click opens the file at the place the match was found.
-- **Ranked by BM25** at the passage level, so a passage that genuinely concerns the term outranks one that merely repeats it.
+- **Passages in context,** with the amount of surrounding text adjustable. A double-click opens the file.
+- **Ranked by BM25** at the passage level, so repeating a term has diminishing returns and long passages are not favoured.
 - **A cache that knows when it is stale.** It is keyed to a signature of every eligible file's path, modification time and size, so any addition, deletion, rename or edit is detected.
 - **Results export** to Markdown, plain text, HTML or PDF.
-- **Delivered as a per-user Windows installer** that needs no administrator rights, with a portable build as well. Licensed AGPL-3.0.
+- **Delivered as a per-user MSI installer** that needs no administrator rights, with a portable build as well. Licensed AGPL-3.0.
 
 ## Key decisions and trade-offs
 
