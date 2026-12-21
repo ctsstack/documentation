@@ -10,7 +10,8 @@ Most of my repositories are private. These pages describe what is in them: the p
 |---|---|---|
 | [Coordination method for AI-assisted work](projects/coordination-method.md) | Running several AI agents on one body of work without losing control of decisions | Demonstrated; in daily use |
 | [Governed document admission (CTS-Lite and Forge)](projects/governed-admission.md) | Proving what entered a record set, unaltered, and detecting tampering later | Demonstrated; prototype |
-| [Evaluating models and search](projects/evaluation.md) | Testing whether a local model can do a real job, and keeping search explainable | Demonstrated, one test |
+| [Evaluating a local model](projects/evaluation.md) | Testing whether a local model can do a real job before trusting it with one | Demonstrated, one test |
+| [DCS, Document Context Search](projects/dcs.md) | A released local search tool that returns ranked passages in context, used beyond my own work | Released |
 | [ctsstack Folio](projects/folio.md) | A shipped product whose privacy claims were checked against its code | Released, pilot-ready; development paused |
 | [CTS governance](projects/governance.md) | Rules kept as a versioned corpus, where storage does not make information governed | In use |
 | [Sieve](projects/sieve.md) | Explainable, reproducible triage of a document corpus, where a model may propose and only a person confirms | Prototype |
