@@ -1,97 +1,20 @@
-# CTS-Docs
+# Tom Knopp · ctsstack
 
-**CTS-Docs** is the public-facing documentation and narrative repository for the **Cognition Topology Stack (CTS)**.
+I design and run AI-assisted work with the rules set first: what an AI may see, how its output is checked, and who decides. Then I choose or build tools that keep to those rules, including models that run on local hardware. Before this, I spent decades in enterprise and federal solution design and technical pre-sales.
 
-It exists to explain, contextualize, and communicate CTS to external audiences without redefining or diluting its canonical governance, protocol, or architecture.
+Most of my repositories are private. These pages describe what is in them: the problem each one addresses, how it is built, the decisions behind it, and its honest state. AI coding agents wrote most of the recent code to my specifications. I make the rulings and the merges, and an independent AI reviewer checks the work, before merge for anything other people use.
 
----
+## Selected work
 
-## Purpose
+| Project | What it shows | State |
+|---|---|---|
+| [Coordination method for AI-assisted work](projects/coordination-method.md) | Running several AI agents on one body of work without losing control of decisions | Demonstrated; in daily use |
+| [Governed document admission (CTS-Lite and Forge)](projects/governed-admission.md) | Proving what entered a record set, unaltered, and detecting tampering later | Demonstrated; prototype |
+| [Evaluating models and search](projects/evaluation.md) | Testing whether a local model can do a real job, and keeping search explainable | Demonstrated, one test |
+| [ctsstack Folio](projects/folio.md) | A shipped product whose privacy claims were checked against its code | Released, pilot-ready; development paused |
+| [CTS governance](projects/governance.md) | Rules kept as a versioned corpus, where storage does not make information governed | In use |
+| [Sieve](projects/sieve.md) | Explainable, reproducible triage of a document corpus, where a model may propose and only a person confirms | Prototype |
+| [Runtime and CWT](projects/runtime-and-cwt.md) | A clean layer between tools and Windows, and a tool that restores a working context | Prototype |
+| [Services platform and Time Audit](projects/services-platform.md) | A private services platform with a contract, invariants and a reference record service | Prototype; running daily, single operator |
 
-This repository provides:
-
-- Conceptual explanations of CTS principles
-- High-level architectural overviews
-- Marketing and positioning narratives
-- Landing-page and website copy
-- FAQs and audience-oriented documentation
-
-It is written **for humans**, not for enforcement or execution.
-
----
-
-## Authority & Canonical Status
-
-Content in this repository is:
-
-- **Non-canonical**
-- **Non-binding**
-- **Explanatory only**
-
-This repository does **not** define:
-- governance rules
-- protocol invariants
-- architectural authority
-- metadata law
-- binding standards
-
-Canonical sources of truth live in:
-- **CTS** — canonical surface and reference implementations
-- **CTS-Governance** — authority, policy, protocol, and metadata law
-
-Where applicable, documents here must link to their canonical counterparts.
-
----
-
-## What Belongs Here
-
-- Marketing narratives and positioning
-- Problem-space articulation
-- Conceptual explanations (local-first, provenance, topology)
-- High-level architecture descriptions
-- Website and landing-page copy
-- FAQs and onboarding material
-
----
-
-## What Does *Not* Belong Here
-
-- Governance artifacts
-- Policy or enforcement rules
-- Canonical protocol definitions
-- Binding architectural decisions
-- Reference implementations or executable code
-
-Artifacts that acquire authority **must be promoted** to canonical repositories.
-
----
-
-## Relationship to Other CTS Repositories
-
-- **CTS-Workbench**  
-  Drafts, experiments, and pre-canonical thinking
-
-- **CTS-Docs** *(this repo)*  
-  Narrative, explanation, and communication
-
-- **CTS / CTS-Governance**  
-  Canonical authority and system definition
-
-This separation is intentional and enforced.
-
----
-
-## Status
-
-- Scope: explanatory and narrative
-- Stability: evolving
-- Visibility: private during early development
-- External commitments: none
-
----
-
-## Intent
-
-CTS-Docs exists to make CTS understandable **without making it fragile**.
-
-Clarity here should reduce friction for readers while preserving the integrity and authority of the CTS canonical core.
+Each page gives its date and maturity: **demonstrated** (a run is on record), **prototype** (runs on my workstation), **released** or **in use**.
