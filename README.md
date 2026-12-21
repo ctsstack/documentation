@@ -16,5 +16,13 @@ Most of my repositories are private. These pages describe what is in them: the p
 | [Sieve](projects/sieve.md) | Explainable, reproducible triage of a document corpus, where a model may propose and only a person confirms | Prototype |
 | [Runtime and CWT](projects/runtime-and-cwt.md) | A clean layer between tools and Windows, and a tool that restores a working context | Prototype |
 | [Services platform and Time Audit](projects/services-platform.md) | A private services platform with a contract, invariants and a reference record service | Prototype; running daily, single operator |
+| [Daily edition](projects/daily-edition.md) | A local model making editorial judgments against a written brief, with code checking every fact | In use; personal tool |
 
 Each page gives its date and maturity: **demonstrated** (a run is on record), **prototype** (runs on my workstation), **released** or **in use**.
+
+## Other repositories
+
+- **CPSF (private service fabric):** the architecture documents behind the services platform. They cover the target architecture, an as-built assessment, architecture decision records, a gap and risk register, and an implementation plan.
+- **WEN:** a floating launcher and control surface for Windows, built in 2025. It is parked, and the runtime layer above was designed to serve it.
+- **Visualizations:** a concept visualization built from a declarative specification, validated first, into a self-contained web page; the build stops rather than produce a broken page.
+- **Site:** the public website, [ctsstack.com](https://www.ctsstack.com).
