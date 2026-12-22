@@ -11,7 +11,7 @@ Personal records such as time, sleep and documents were scattered across files t
 **A platform, separate from where it runs.** The platform is a service contract, a skeleton for new modules and the reference modules. The fabric is a private overlay network, a container host and the conventions that bind them. Moving to a VPS would change the fabric and leave the platform untouched.
 
 - **A contract with module classes:** record services, projections, appliances and execution capabilities. A new record module starts from the skeleton and gets health checks, status, idempotent creates, soft deletes, backup and export without extra work.
-- **The compose file is the manifest.** Each service declares labels, and a status board discovers modules from them. Adding a service adds it to the board, with no second list to maintain.
+- **The compose file is the manifest.** Each service declares labels, and Switchboard, the platform's status page, discovers the modules from them through the container runtime. It shows every module and its live health on one page. Adding a service adds it to Switchboard, with no second list to maintain.
 - **Invariants:**
   1. One writer per domain, and it is the service.
   2. Data lives on the service's own disk, never on a synced path.
@@ -25,7 +25,7 @@ Personal records such as time, sleep and documents were scattered across files t
 - deletes are soft;
 - the client chooses each entry's ID, so a phone that queued entries offline can replay them any number of times and each lands exactly once.
 
-Other modules include a document generator (Markdown to styled PDF, with read-only access to my notes), a habit tracker, a status board, and a business-records appliance with a read-only projection.
+Other modules include a document generator (Markdown to styled PDF, with read-only access to my notes), a habit tracker, Switchboard, and a business-records appliance with a read-only projection.
 
 ## Known limits
 

@@ -1,6 +1,6 @@
-# Evaluating models and search
+# Evaluating a local model
 
-*State: hand-run tests on my own documents. Not repeated on client data.*
+*State: a hand-run test on my own documents. Not repeated on client data.*
 
 ## The problem
 
@@ -13,17 +13,10 @@
 - **Result:** most suggested categories were accepted, at around a second per file. Two system hangs were traced to the model host's default settings, not to the model.
 - **Lesson:** a file of account-recovery codes was in the first sample. The codes were replaced and the outputs scrubbed. Since then, an exclusion list is applied before any file meets a model. That is now the first step I would take with any client.
 
-## Explainable search (DCS)
-
-DCS is a local document search tool for PDF, Word, OpenDocument, text and Markdown files. It does exact word and phrase search, ranks passages with BM25, and shows each match in context. It is distributed as a Windows installer.
-
-- **Semantic and AI modes are in the interface, disabled and marked planned.**
-
 ## Key decisions and trade-offs
 
 - **Judge before you build.** The categories were fixed before any result was seen, so "it feels better" does not count.
-- **Keyword first.** Plain ranking is explainable and fast. Smarter modes must earn their place.
 
 ## My role
 
-I designed the model test and judged every result, and set the search design.
+I designed the test and judged every result. For search, see [DCS](dcs.md).
