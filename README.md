@@ -24,6 +24,6 @@ Each page gives its date and maturity: **demonstrated** (a run is on record), **
 ## Other repositories
 
 - **CPSF (private service fabric):** the architecture documents behind the services platform. They cover the target architecture, an as-built assessment, architecture decision records, a gap and risk register, and an implementation plan.
-- **WEN:** a floating launcher and control surface for Windows, built in 2025. It is parked, and the runtime layer above was designed to serve it.
+- **WEN:** a floating launcher and control surface for Windows, built in 2025; the runtime layer above was designed to serve it.
 - **Visualizations:** a concept visualization built from a declarative specification, validated first, into a self-contained web page; the build stops rather than produce a broken page.
 - **Site:** the public website, [ctsstack.com](https://www.ctsstack.com).
