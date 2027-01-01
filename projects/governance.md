@@ -1,6 +1,6 @@
 # CTS governance: rules as a versioned corpus
 
-*State: in use since early 2026, governing my own CTS work. The governance repository is private. CTS engineering has been on hold since 10 December 2026. This page describes the ideas and the structure; it does not reproduce the corpus.*
+*Status: in use since early 2026, governing my own CTS work. The governance repository is private. CTS engineering has been on hold since 10 December 2026. This page describes the ideas and the structure; it does not reproduce the corpus.*
 
 ## The problem
 

@@ -1,6 +1,6 @@
 # ctsstack Folio
 
-*State: released for Windows with a public download page; first outside testers invited; development paused December 2026.*
+*Status: Windows release with a public download page. An independent AI reviewer checked its privacy claims against the code. First outside testers invited; development paused while I await feedback.*
 
 ## The problem
 

@@ -1,6 +1,6 @@
 # Sieve: explainable triage of a document corpus
 
-*State: prototype with tests and synthetic fixtures. The deterministic profile works; the model-backed modes are stubbed and not wired. Part of CTS, on hold since 10 December 2026.*
+*Status: prototype with tests and synthetic fixtures. The deterministic profile works; the model-backed modes are stubbed and not wired. Part of CTS, on hold since 10 December 2026.*
 
 ## The problem
 

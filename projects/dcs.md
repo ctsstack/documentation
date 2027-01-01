@@ -1,6 +1,6 @@
-# DCS: Document Context Search
+# DCS - Document Context Search
 
-*State: released as a Windows MSI installer at version 1.3, and used by people other than me.*
+*Status: released as a Windows MSI installer at version 1.3, and used by people other than me.*
 
 ## The problem
 
