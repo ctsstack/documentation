@@ -2,7 +2,7 @@
 
 I design and run AI-assisted work with the rules set first: what an AI may see, how its output is checked, and who decides. Then I choose or build tools that keep to those rules, including models that run on local hardware. Before this, I spent decades in enterprise and federal solution design and technical pre-sales.
 
-Most of my repositories are private. These pages describe what is in them: the problem each one addresses, how it is built, the decisions behind it, and its honest state. AI coding agents wrote the code for these tools to my specifications. I made every ruling and every merge, and a separate, often adversarial, AI reviewer checks the work before any merge to a tool that others use.
+Most of my repositories are private. These pages describe what is in them: the problem each one addresses, how it is built, the decisions behind it, and its honest state. AI coding agents wrote the code for these tools to my specifications. I made every ruling and every merge, and an independent AI reviewer, often adversarial, checks the work.
 
 A one-page summary of this work, with my background, is in the [portfolio](portfolio.md).
 
@@ -13,7 +13,7 @@ A one-page summary of this work, with my background, is in the [portfolio](portf
 | [Coordination method for AI-assisted work - a Harness](projects/coordination-method.md) | Running several AI agents on one body of work without losing control of decisions | In daily use since autumn 2026 |
 | [CTS-Lite, governed document admission](projects/governed-admission.md) | Proving what entered a record set, unaltered, and detecting tampering later | Demonstration on my workstation, independently rechecked and reproduced |
 | [Local-model classification test](projects/evaluation.md) | Testing whether a local model can do a real job before trusting it with one | One hand-run test on my own documents |
-| [DCS - Document Context Search](projects/dcs.md) | A released local search tool that returns ranked passages in context, used beyond my own work | Released with a Windows installer; in use beyond my own work |
+| [DCS - Document Context Search](projects/dcs.md) | A released local search tool that returns ranked passages in context, used beyond my own work | Released as a Windows MSI installer at version 1.3; in use beyond my own work |
 | [ctsstack Folio](projects/folio.md) | A shipped product whose privacy claims were checked against its code | Windows release with a public download page; development paused while I await feedback |
 | [Daily Edition](projects/daily-edition.md) | A local model making editorial judgments against a written brief, with code checking every fact | In use for my own education since December 2026; scheduled to run nightly |
 | [Switchboard](projects/switchboard.md) | One status page for every service, discovered from the services' own labels | In daily use as the status page of my services platform |
