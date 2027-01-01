@@ -1,6 +1,6 @@
-# Governed document admission (CTS-Lite and Forge)
+# CTS-Lite, governed document admission
 
-*State: prototype on my workstation, independently rechecked and reproduced. Never installed elsewhere. Part of CTS, on hold since 10 December 2026; the demonstration has been paused since 14 November 2026.*
+*Status: prototype on my workstation, independently rechecked and reproduced. Never installed elsewhere. Part of CTS, on hold since 10 December 2026; the demonstration has been paused since 14 November 2026.*
 
 ## The problem
 

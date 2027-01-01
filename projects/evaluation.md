@@ -1,6 +1,6 @@
-# Evaluating a local model
+# Local-model classification test
 
-*State: a hand-run test on my own documents. Not repeated on client data.*
+*Status: a hand-run test on my own documents. Not repeated on client data.*
 
 ## The problem
 

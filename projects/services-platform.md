@@ -1,6 +1,6 @@
 # Services platform and Time Audit
 
-*State: a private services platform running daily on my own network. Time Audit is its reference module. It has a single operator and is not packaged for others.*
+*Status: a private services platform running daily on my own network. Time Audit is its reference module. It has a single operator and is not packaged for others.*
 
 ## The problem
 

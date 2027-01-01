@@ -1,6 +1,6 @@
-# Coordination method for AI-assisted work
+# Coordination method for AI-assisted work - a Harness
 
-*State: in daily use since autumn 2026, on my own work. It has not been run for a client.*
+*Status: in daily use since autumn 2026, on my own work. It has not been run for a client.*
 
 ## The problem
 
